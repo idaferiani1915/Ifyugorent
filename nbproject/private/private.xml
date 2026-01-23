@@ -3,18 +3,16 @@
     <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
     <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
         <group>
+            <file>file:/C:/A%20SEM%203/PBO/CODINGAN/Rental%20Kendaraan/src/main/MainApp.java</file>
             <file>file:/C:/A%20SEM%203/PBO/CODINGAN/Rental%20Kendaraan/src/service/TransaksiService.java</file>
             <file>file:/C:/A%20SEM%203/PBO/CODINGAN/Rental%20Kendaraan/src/model/Mobil.java</file>
-            <file>file:/C:/A%20SEM%203/PBO/CODINGAN/Rental%20Kendaraan/src/view/DialogPenyewaan.java</file>
+            <file>file:/C:/A%20SEM%203/PBO/CODINGAN/Rental%20Kendaraan/src/view/DialogKelolaPelanggan.java</file>
+            <file>file:/C:/A%20SEM%203/PBO/CODINGAN/Rental%20Kendaraan/src/view/DialogTransaksi.java</file>
             <file>file:/C:/A%20SEM%203/PBO/CODINGAN/Rental%20Kendaraan/src/model/Kendaraan.java</file>
-            <file>file:/C:/A%20SEM%203/PBO/CODINGAN/Rental%20Kendaraan/src/model/Penyewa.java</file>
+            <file>file:/C:/A%20SEM%203/PBO/CODINGAN/Rental%20Kendaraan/src/view/DialogPenyewaan.java</file>
             <file>file:/C:/A%20SEM%203/PBO/CODINGAN/Rental%20Kendaraan/src/model/Motor.java</file>
-            <file>file:/C:/A%20SEM%203/PBO/CODINGAN/Rental%20Kendaraan/src/dao/PenyewaDAO.java</file>
-            <file>file:/C:/A%20SEM%203/PBO/CODINGAN/Rental%20Kendaraan/src/Util/Koneksi.java</file>
             <file>file:/C:/A%20SEM%203/PBO/CODINGAN/Rental%20Kendaraan/src/model/Transaksi.java</file>
             <file>file:/C:/A%20SEM%203/PBO/CODINGAN/Rental%20Kendaraan/src/view/DashboardAdmin.java</file>
-            <file>file:/C:/A%20SEM%203/PBO/CODINGAN/Rental%20Kendaraan/src/dao/TransaksiDAO.java</file>
-            <file>file:/C:/A%20SEM%203/PBO/CODINGAN/Rental%20Kendaraan/src/dao/KendaraanDAO.java</file>
         </group>
     </open-files>
 </project-private>

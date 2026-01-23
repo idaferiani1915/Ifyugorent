@@ -1,8 +1,4 @@
-/*
- * To change this license header, choose License Headers in Project Properties.
- * To change this template file, choose Tools | Templates
- * and open the template in the editor.
- */
+
 package view;
 
 import javax.swing.JTable;
@@ -10,22 +6,14 @@ import javax.swing.JOptionPane;
 import javax.swing.JTextField;
 import javax.swing.table.DefaultTableModel;
 
-// Jika koneksi kamu ada di package koneksi
 import Util.Koneksi;
 
 import java.sql.Connection;
 import java.sql.PreparedStatement;
 import java.sql.ResultSet;
 
-/**
- *
- * @author MyBook Z Series
- */
 public class DialogKelolaPelanggan extends javax.swing.JDialog {
 
-    /**
-     * Creates new form DialogDataPelanggan
-     */
     public DialogKelolaPelanggan(java.awt.Frame parent, boolean modal) {
         super(parent, modal);
         initComponents();
